@@ -5,9 +5,23 @@ function closeMenu(){if(!menu||!mobileNav)return;menu.setAttribute('aria-expande
 menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));mobileNav.hidden=!open;});
 mobileNav?.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu?.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus();}});
-// Hooks for a later, consent-aware measurement setup. No tracking script is loaded.
+// One conversion event per WhatsApp activation. Never include the message URL or form data.
 function contactEvent(channel){window.dispatchEvent(new CustomEvent('sabirlar:contact',{detail:{channel,path:location.pathname}}));}
-document.querySelectorAll('[data-contact]').forEach(link=>link.addEventListener('click',()=>contactEvent(link.dataset.contact)));
+document.querySelectorAll('[data-contact]').forEach(link=>link.addEventListener('click',e=>{
+ contactEvent(link.dataset.contact);
+ if(link.dataset.contact!=='whatsapp'||e.defaultPrevented)return;
+ const destination=new URL(link.href);
+ if(destination.origin!=='https://wa.me'||destination.pathname!=='/905465106172')return;
+ const sameTab=!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0&&(!link.target||link.target==='_self');
+ let opened=false;
+ const open=()=>{if(!opened){opened=true;window.location.assign(destination.href);}};
+ // Give GTM tags time to finish, with a fallback when GTM is blocked or unpublished.
+ if(sameTab){e.preventDefault();setTimeout(open,1200);}
+ window.dataLayer=window.dataLayer||[];
+ window.dataLayer.push({event:'whatsapp_click',contact_channel:'whatsapp',page_path:location.pathname,
+  link_location:link.id==='message-link'?'message_form':link.closest('.mobile-contact')?'mobile_bar':link.closest('footer, .closing')?'footer':link.closest('.hero')?'hero':'page',
+  ...(sameTab?{eventCallback:open,eventTimeout:1000}:{})});
+}));
 const form=document.querySelector('#request-form');
 if(form){
  const params=new URLSearchParams(location.search);

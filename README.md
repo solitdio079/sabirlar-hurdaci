@@ -91,7 +91,7 @@ Netlify deploy previews and branch deploys are generated with `noindex` and a di
 
 Additional destinations: `/hizmetler/`, `/hurda-fiyatlari/`, `/hizmet-bolgeleri/`, `/iletisim/`, `/gizlilik/`.
 
-No Google Ads, analytics or Meta Pixel script is installed. `sabirlar:contact` browser events expose channel (`call` / `whatsapp`) and pathname for a future consent-aware integration. Contact clicks are not confirmed completed calls, sent messages or sales. Organic ranking and paid ad position cannot be guaranteed by website copy or headings.
+Google Tag Manager container `GTM-W63JP7H8` is installed on every page. WhatsApp activations push `whatsapp_click` to the data layer; page loads, phone links and message preview submissions do not push this conversion event. See [ads/WHATSAPP-TRACKING.md](ads/WHATSAPP-TRACKING.md) for required GTM and Google Ads configuration. The container must be configured and published separately. Contact clicks are not confirmed completed calls, sent messages or sales. Organic ranking and paid ad position cannot be guaranteed by website copy or headings.
 
 ## Validation completed
 
