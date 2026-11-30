@@ -1,0 +1,24 @@
+{
+  "businessName": "Sabırlar",
+  "callAsset": {
+    "country": "TR",
+    "phoneNumber": "+905465106172",
+    "schedule": "Telefonun gerçekten yanıtlandığı saatlerde gösterilecek; saatler işletme tarafından girilmeli."
+  },
+  "structuredSnippet": {
+    "language": "Turkish",
+    "header": "Service catalog (Google Ads arayüzünde Türkçe karşılığını seçin)",
+    "values": [
+      "Bakır hurda alımı",
+      "Demir hurda alımı",
+      "Kablo hurda alımı",
+      "Alüminyum hurda alımı",
+      "Sarı / pirinç hurda",
+      "Toplu metal hurda alımı"
+    ]
+  },
+  "sitelinksFile": "sitelinks.csv",
+  "location": "Kuzeykent Sanayi, Kastamonu Merkez",
+  "locationAsset": "Doğrulanmış Google Business Profile mevcutsa bağlanabilir; yeni bir harita kaydı oluşturulmadı.",
+  "campaignStatus": "Draft / Paused; nothing uploaded"
+}

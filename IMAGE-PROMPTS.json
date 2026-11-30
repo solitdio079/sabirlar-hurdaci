@@ -1,0 +1,35 @@
+{
+  "method": "Built-in image_gen tool; one generation per asset. WebP copies optimized for web delivery.",
+  "disclosure": "All seven generated images depict generic illustrative subjects, not the real Sabırlar site, inventory or machinery.",
+  "sharedPrompt": "Use case: photorealistic-natural. Asset type: original landscape 3:2 editorial photograph for a Turkish scrap-metal recycling website, matching a coherent premium industrial photo series. Authentic material textures, restrained charcoal and neutral tones, natural side daylight, crisp detail, generic illustrative location, realistic objects. No text, signage, branding, watermark, borders or collage. ",
+  "assets": [
+    {
+      "file": "public/images/copper-v2.webp",
+      "fullPrompt": "Use case: photorealistic-natural. Asset type: landscape photograph for a Turkish scrap-metal recycling service website card and detail page. Create one original editorial industrial photograph, wide 3:2 composition: a carefully sorted bundle of thick stripped copper electrical conductors and reddish copper pipe offcuts in a clean dark steel sorting bin. Authentic matte scratched metal, visible copper strands, subtle patina, natural directional morning light, crisp tactile detail, professional restrained industrial color grading. Camera slightly above bin level, shallow but readable depth of field, copper is unmistakably the only principal material. Generic illustrative scene, not a real named company's facility. No people, signage, text, logos, graphics, borders, watermarks or collage."
+    },
+    {
+      "file": "public/images/cable-v2.webp",
+      "appendToSharedPrompt": "A close-up of neatly coiled discarded insulated industrial electrical cables in a steel sorting crate, visible cut ends showing copper strands and black, red and grey insulation; larger coiled cables in background. Distinguish insulated cable from bare copper wire. Three-quarter overhead composition."
+    },
+    {
+      "file": "public/images/iron-v2.webp",
+      "appendToSharedPrompt": "Heavy weathered steel I-beam offcuts, angle profiles and cut plate neatly stacked in a metal recycling bay. Cool grey metal and muted rust, strong diagonal composition and clear weight, a shallow industrial background. No vehicles or people."
+    },
+    {
+      "file": "public/images/aluminum-v2.webp",
+      "appendToSharedPrompt": "Bright silver aluminium extrusion offcuts, hollow window profiles and flat aluminium sheet pieces carefully sorted in a reusable industrial bin. Clean recognizable geometric cross sections, brushed and scratched aluminium textures, cool natural light. Close-up three-quarter view. No copper or steel as primary subject."
+    },
+    {
+      "file": "public/images/brass-v2.webp",
+      "appendToSharedPrompt": "A heap of yellow brass plumbing fittings, solid brass valves, elbows and faucet bodies in a grey sorting container. Authentic warm golden matte alloy with slight age and oxidization, no chrome plating dominating the subject. Editorial close-up, dark industrial background."
+    },
+    {
+      "file": "public/images/bulk-v2.webp",
+      "appendToSharedPrompt": "A wide organized industrial scrap loading area: separate open metal bins containing steel offcuts, aluminium profiles, copper cable, beside an unbranded flatbed truck and a stationary material-handling grapple in the far background. Overcast morning light, physically plausible machinery, no people, no business names, no written labels. This is an illustrative industrial scene, not a portrait of a real company."
+    },
+    {
+      "file": "public/images/recycling-v2.webp",
+      "appendToSharedPrompt": "An original wide photograph of a generic modern metal recovery yard: sorted metal in foreground, a stationary red material-handling machine with a grapple beside piles of metal in background. Natural daylight, subtle atmospheric depth, navy-grey and earthy textures, orderly but believable working site. No people, no signage, no names or logos. Compose with a strong foreground and spatial depth for an about-section photo."
+    }
+  ]
+}
